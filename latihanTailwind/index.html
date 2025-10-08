@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page Produk - Raidha Digital Solutions</title>
+    <!-- Memuat Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Konfigurasi Tailwind untuk Font Inter dan Transisi -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary-blue': '#1e40af', /* Warna Biru Primer */
+                        'secondary-cyan': '#06b6d4', /* Warna Cyan Sekunder */
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Memuat Font Inter dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS tambahan untuk memastikan transisi lebih halus */
+        .transition-all-200 {
+            transition-property: all;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 200ms;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+
+    <!-- Header (Logo dan Navigasi) -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <!-- Utility Layout: container dan flex -->
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            
+            <!-- Logo -->
+            <a href="#" class="text-2xl font-bold text-primary-blue hover:text-secondary-cyan transition-colors duration-200">
+                Raidha Digital
+            </a>
+
+            <!-- Navigasi Desktop -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#fitur" class="text-gray-600 hover:text-primary-blue font-medium transition-all-200">Fitur</a>
+                <a href="#testimoni" class="text-gray-600 hover:text-primary-blue font-medium transition-all-200">Testimoni</a>
+                <a href="#kontak" class="text-gray-600 hover:text-primary-blue font-medium transition-all-200">Kontak</a>
+                <!-- Link dengan hover dan transisi -->
+                <a href="#" class="bg-primary-blue text-white px-4 py-2 rounded-lg hover:bg-secondary-cyan transition-all-200">
+                    Daftar Sekarang
+                </a>
+            </nav>
+
+            <!-- Tombol Toggle Navigasi Mobile -->
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 hover:text-primary-blue focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        
+        <!-- Navigasi Mobile (Disembunyikan secara default) -->
+        <nav id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
+            <a href="#fitur" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 transition-colors duration-150" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Fitur</a>
+            <a href="#testimoni" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 transition-colors duration-150" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Testimoni</a>
+            <a href="#kontak" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 transition-colors duration-150" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Kontak</a>
+            <a href="#" class="block px-4 py-3 bg-primary-blue text-white text-center hover:bg-secondary-cyan transition-all-200" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Daftar Sekarang</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="py-16 md:py-24 bg-white">
+            <!-- Utility Layout: container -->
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Utility Layout: grid responsif -->
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    
+                    <!-- Konten Hero -->
+                    <div class="md:order-1 order-2 text-center md:text-left">
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 mb-4 leading-tight">
+                            Kelola Proyek Anda dengan <span class="text-primary-blue">Efisiensi Maksimal</span>
+                        </h1>
+                        <p class="text-lg text-gray-600 mb-8">
+                            Aplikasi Raidha Projects membantu tim Anda berkolaborasi, melacak kemajuan, dan mencapai target lebih cepat.
+                        </p>
+                        <!-- Tombol CTA dengan hover dan transisi -->
+                        <a href="#" class="inline-block bg-secondary-cyan text-white font-bold py-3 px-8 rounded-full text-lg shadow-lg hover:bg-primary-blue transform hover:scale-105 transition-all-200">
+                            Coba Gratis 7 Hari
+                        </a>
+                    </div>
+                    
+                    <!-- Gambar Utama -->
+                    <div class="md:order-2 order-1">
+                        <img src="https://placehold.co/600x400/1e40af/ffffff?text=Product+Dashboard" alt="Dashboard Produk" class="rounded-xl shadow-2xl w-full h-auto object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Fitur -->
+        <section id="fitur" class="py-16 md:py-20 bg-gray-100">
+            <!-- Utility Layout: container -->
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Fitur Utama</h2>
+                <p class="text-xl text-gray-600 mb-12">Semua yang Anda butuhkan dalam satu platform terpadu.</p>
+                
+                <!-- Utility Layout: grid responsif untuk 3 fitur -->
+                <div class="grid md:grid-cols-3 gap-8 lg:gap-12">
+                    
+                    <!-- Fitur 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:scale-[1.02]">
+                        <div class="text-primary-blue mb-4">
+                            <svg class="w-10 h-10 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M17 16h.01"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Manajemen Tugas Terstruktur</h3>
+                        <p class="text-gray-600">Buat, alokasikan, dan lacak tugas dengan *interface* yang intuitif dan *kanban boards* interaktif.</p>
+                    </div>
+
+                    <!-- Fitur 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:scale-[1.02]">
+                        <div class="text-primary-blue mb-4">
+                            <svg class="w-10 h-10 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Pelacakan Waktu Real-time</h3>
+                        <p class="text-gray-600">Monitor waktu yang dihabiskan untuk setiap proyek dan tugas untuk meningkatkan akuntabilitas tim.</p>
+                    </div>
+                    
+                    <!-- Fitur 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:scale-[1.02]">
+                        <div class="text-primary-blue mb-4">
+                            <svg class="w-10 h-10 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h10M7 16h10M12 21l-7-7H3V3h18v11h-2l-7 7z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Laporan dan Analisis Kuat</h3>
+                        <p class="text-gray-600">Dapatkan wawasan mendalam dengan laporan yang dapat disesuaikan untuk mengukur kinerja proyek.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimoni Section -->
+        <section id="testimoni" class="py-16 md:py-20">
+            <!-- Utility Layout: container -->
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Kata Mereka Tentang Kami</h2>
+                <p class="text-xl text-gray-600 mb-12">Lihat bagaimana Raidha Projects telah mengubah cara kerja tim.</p>
+
+                <!-- Utility Layout: flex responsif untuk testimoni -->
+                <div class="flex flex-col md:flex-row gap-8 justify-center">
+                    
+                    <!-- Testimoni 1 -->
+                    <div class="md:w-1/2 bg-white p-8 rounded-xl shadow-xl border-t-4 border-secondary-cyan">
+                        <p class="text-xl italic text-gray-700 mb-4">
+                            "Sejak menggunakan Raidha Projects, waktu penyelesaian proyek kami berkurang 30%. Kolaborasi tim menjadi sangat mudah dan transparan."
+                        </p>
+                        <div class="flex items-center justify-center mt-6">
+                            <img src="https://placehold.co/50x50/1e40af/ffffff?text=JD" alt="Foto John Doe" class="rounded-full mr-4">
+                            <div>
+                                <p class="font-bold text-gray-900">John Doe</p>
+                                <p class="text-sm text-primary-blue">CTO, Tech Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimoni 2 -->
+                    <div class="md:w-1/2 bg-white p-8 rounded-xl shadow-xl border-t-4 border-primary-blue">
+                        <p class="text-xl italic text-gray-700 mb-4">
+                            "Laporan yang dihasilkan sangat membantu kami dalam membuat keputusan bisnis yang lebih cerdas dan tepat waktu. Investasi yang sangat berharga!"
+                        </p>
+                        <div class="flex items-center justify-center mt-6">
+                            <img src="https://placehold.co/50x50/06b6d4/333333?text=SA" alt="Foto Sarah Ali" class="rounded-full mr-4">
+                            <div>
+                                <p class="font-bold text-gray-900">Sarah Ali</p>
+                                <p class="text-sm text-secondary-cyan">Project Manager, Kreatif Studio</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CTA Akhir -->
+        <section id="kontak" class="bg-primary-blue py-16">
+             <!-- Utility Layout: container -->
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-bold text-white mb-4">Siap Memulai?</h2>
+                <p class="text-xl text-primary-blue-200 mb-8 text-white">
+                    Bergabunglah dengan ribuan tim yang telah sukses menggunakan Raidha Projects.
+                </p>
+                <!-- Tombol CTA dengan hover dan transisi -->
+                <a href="#" class="inline-block bg-white text-primary-blue font-bold py-4 px-10 rounded-full text-xl shadow-2xl hover:bg-gray-200 transform hover:scale-105 transition-all-200">
+                    Mulai Uji Coba Gratis
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <!-- Utility Layout: container -->
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Utility Layout: grid responsif -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                
+                <!-- Kolom 1: Informasi Singkat -->
+                <div class="col-span-full md:col-span-1">
+                    <h4 class="text-xl font-bold mb-4">Raidha Digital</h4>
+                    <p class="text-gray-400 text-sm">
+                        Didirikan oleh Raidha Zulfa Wardatunnisa. Kami berdedikasi untuk memberikan solusi manajemen proyek yang intuitif dan kuat.
+                    </p>
+                </div>
+
+                <!-- Kolom 2: Tautan Cepat -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 border-b-2 border-secondary-cyan inline-block">Produk</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#fitur" class="text-gray-400 hover:text-white transition-colors duration-200">Fitur</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">Harga</a></li>
+                        <li><a href="#testimoni" class="text-gray-400 hover:text-white transition-colors duration-200">Testimoni</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 3: Dukungan -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 border-b-2 border-secondary-cyan inline-block">Dukungan</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">Bantuan</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">Kebijakan Privasi</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 4: Sosial Media -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 border-b-2 border-secondary-cyan inline-block">Ikuti Kami</h4>
+                    <!-- Utility Layout: flex untuk ikon sosial media -->
+                    <div class="flex space-x-4 text-2xl">
+                        <!-- Ikon Placeholder -->
+                        <a href="#" class="text-gray-400 hover:text-secondary-cyan transition-colors duration-200" aria-label="LinkedIn">
+                            in
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary-cyan transition-colors duration-200" aria-label="Twitter">
+                            X
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary-cyan transition-colors duration-200" aria-label="Instagram">
+                            @
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 pt-6 border-t border-gray-700 text-center">
+                <p class="text-sm text-gray-400">&copy; 2024 Raidha Zulfa Wardatunnisa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript untuk Toggle Navigasi Mobile
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
